@@ -1,0 +1,6 @@
+/logs/
+__pycache__/
+/.idea/
+/.vscode/
+Thumbs.db
+Desktop.ini
